@@ -43,8 +43,8 @@
   modalHeading="Replace file"
   primaryButtonText="Replace"
   secondaryButtonText="Cancel"
-  {...{ 'on:click:button--primary': replace }}
-  {...{ 'on:click:button--secondary': reset }}
+  on:click:button--primary={replace}
+  on:click:button--secondary={reset}
   primaryButtonDisabled={!isReady}
 >
   {#if isReady}

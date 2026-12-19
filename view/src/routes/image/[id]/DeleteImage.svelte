@@ -41,8 +41,8 @@
   modalHeading="Delete a image"
   primaryButtonText="Delete"
   secondaryButtonText="cancel"
-  {...{ 'on:click:button--primary': remove }}
-  {...{ 'on:click:button--secondary': () => (open = false) }}
+  on:click:button--primary={remove}
+  on:click:button--secondary={() => (open = false)}
 >
   <p>Delete all bound record and files.</p>
 </Modal>
